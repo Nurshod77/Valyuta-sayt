@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #1e1e2f, #2e2e42);
+    min-height: 100vh;
+    padding: 20px;
+    transition: .3s;
+}
+
+body.light {
+    background: #f2f5f8;
+}
+
+.container {
+    max-width: 700px;
+    margin: auto;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: 32px;
+    color: #fff;
+}
+
+body.light h1 {
+    color: #222;
+}
+
+#themeToggle {
+    background: #ffffff33;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 10px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+body.light #themeToggle {
+    background: #00000022;
+}
+
+/* Search */
+#search {
+    width: 100%;
+    padding: 12px;
+    font-size: 18px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    border: none;
+}
+
+/* Converter */
+.converter {
+    background: rgba(255,255,255,0.1);
+    padding: 20px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+body.light .converter {
+    background: #fff;
+    color: #000;
+}
+
+.converter input,
+.converter select {
+    width: 100%;
+    padding: 12px;
+    margin: 7px 0;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+}
+
+.converter button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    background: #4fa3ff;
+    color: #fff;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.result-box {
+    margin-top: 10px;
+    padding: 12px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 10px;
+}
+
+/* Cards */
+.rates {
+    display: grid;
+    gap: 15px;
+}
+
+.card {
+    padding: 20px;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 14px;
+    font-size: 20px;
+    color: #fff;
+    border: 1px solid rgba(255,255,255,0.2);
+    transition: .3s;
+}
+
+body.light .card {
+    background: #fff;
+    color: #000;
+}
